@@ -1,47 +1,13 @@
-# PlaceAuth Technologies
+# PlaceAuth Technologies website — static Cloudflare Pages version
 
-Official website and web presence for **PlaceAuth Technologies, LLC**.
+This folder is a standalone static-site version of the design review. It follows the flat structure shown for the existing Cloudflare Pages repository: `index.html`, `styles.css`, `app.js`, and `placeauth-emblem.svg`.
 
-## About
+## Wrangler configuration
 
-PlaceAuth Technologies develops commercial software for policy evaluation, operational authorization, admission management, and robotics infrastructure.
+`wrangler.toml` and `wrangler.jsonc` are alternative formats for the same Pages configuration. Use **one file only**; do not keep both in the deployed repository. The configuration points `pages_build_output_dir` to the repository root (`.`), where these static files are located.
 
-The company builds products and integrations that help autonomous systems evaluate and respond to place-specific operating requirements.
+Before deploying, verify that `name = "placeauth-com"` matches the exact Pages project name in Cloudflare. Cloudflare recommends downloading the current Pages configuration from the dashboard with `npx wrangler pages download config <PROJECT_NAME>` and reviewing it before treating a Wrangler file as the production source of truth. Preserve any existing bindings and project-specific settings when merging configuration.
 
-## Website
+Copy the static site files into the repository root and merge the emblem asset. Keep existing project files such as `site-config.js`, `robots.txt`, and `sitemap.xml` when needed, and update their canonical URLs/content for placeauth.com. The page's product-status language and separation between PlaceAuth Technologies and PlaceAuth Foundation are preserved.
 
-https://placeauth.com
-
-## Organization
-
-PlaceAuth Technologies, LLC
-
-Iowa, United States
-
-## Relationship to PlaceAuth Foundation
-
-PlaceAuth Technologies is an independent commercial company.
-
-The PlaceAuth Foundation separately stewards the open Spatial Policy Protocol (SPP).
-
-- Foundation: https://placeauth.org
-- SPP Repository: https://github.com/placeauth/spatial-policy-protocol
-
-The commercial company may develop products and services that implement or integrate with SPP, subject to applicable intellectual property rights and open-source licenses.
-
-## Repository Scope
-
-This repository contains the commercial company's public-facing website.
-
-It does not serve as the source of truth for:
-
-- SPP normative specifications
-- Foundation governance
-- Commercial platform backend services
-- Customer data or deployment infrastructure
-
-## Development Status
-
-Website development is in progress.
-
-Product capabilities and availability will be represented accurately as development progresses.
+The hero city illustration is built from CSS and JavaScript geometry. It is decorative and does not represent a real facility or map. Confirm `contact@placeauth.com` is an active mailbox before publishing.

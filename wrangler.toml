@@ -1,0 +1,5 @@
+# Cloudflare Pages project configuration
+# Confirm "placeauth-com" matches the Pages project name in Cloudflare.
+# This file configures a static Pages site whose output files are in the repository root.
+name = "placeauth-com"
+pages_build_output_dir = "."

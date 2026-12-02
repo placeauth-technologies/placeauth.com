@@ -1,7 +1,0 @@
-{
-  "$schema": "./node_modules/wrangler/config-schema.json",
-  // Confirm "placeauth-com" matches the Pages project name in Cloudflare.
-  // Static site output is in the repository root.
-  "name": "placeauth-com",
-  "pages_build_output_dir": "."
-}

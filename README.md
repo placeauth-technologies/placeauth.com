@@ -29,7 +29,7 @@ See the protocol repository for the current specifications, release status, and 
 
 This repository contains the public website for PlaceAuth Technologies. The site is a static HTML, CSS, and JavaScript project deployed from GitHub through Cloudflare.
 
-The [integration assessment page](https://placeauth.com/assessment/) describes the introductory fixed-scope engagement; its downloadable prospectus is stored in `assets/PlaceAuth-Assessment-Prospectus.pdf`. The [interactive demo](https://demo.placeauth.com) is a separate fictional diagnostic showcase, not a customer deployment.
+The [integration assessment page](https://placeauth.com/assessment/) describes the introductory fixed-scope engagement; its downloadable prospectus is stored in `assets/PlaceAuth-Assessment-Prospectus.pdf`. The [two-minute walkthrough](https://placeauth.com/#walkthrough) uses a local MP4, poster and English WebVTT captions. The [interactive demo](https://demo.placeauth.com) is a separate fictional diagnostic showcase, not a customer deployment.
 
 To preview locally, open `index.html` in a browser or run a local static file server from the repository root. No package installation or build step is required for the static site.
 

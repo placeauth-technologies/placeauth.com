@@ -1,0 +1,156 @@
+WEBVTT
+
+1
+00:00:00.200 --> 00:00:03.428
+Every facility has its own operating
+rules.
+
+2
+00:00:03.528 --> 00:00:06.883
+But how does autonomous software account
+for those rules?
+
+3
+00:00:06.983 --> 00:00:10.756
+That's the problem we're working on at
+PlaceAuth Technologies.
+
+4
+00:00:10.956 --> 00:00:13.185
+Let's look at a fictional warehouse.
+
+5
+00:00:13.285 --> 00:00:18.254
+Receiving, loading, and staff-only areas
+each have their own modeled rules.
+
+6
+00:00:18.354 --> 00:00:22.278
+We'll use a simple inspection request to
+see the difference.
+
+7
+00:00:22.478 --> 00:00:25.555
+In the receiving area, the result is
+permit.
+
+8
+00:00:25.655 --> 00:00:30.503
+The published rule matches the request,
+and we can see which scope and policy
+
+9
+00:00:30.503 --> 00:00:31.541
+revision were evaluated.
+
+10
+00:00:31.741 --> 00:00:36.130
+Move the same request to loading, and the
+result changes to conditional.
+
+11
+00:00:36.230 --> 00:00:41.717
+A supervisor review is required, and that
+approval isn't present in this
+
+12
+00:00:41.717 --> 00:00:42.174
+demonstration.
+
+13
+00:00:42.374 --> 00:00:45.904
+In the staff-only area, the rule returns
+deny.
+
+14
+00:00:46.004 --> 00:00:51.287
+These are diagnostic policy results, not
+commands or permission to operate actual
+
+15
+00:00:51.287 --> 00:00:51.727
+equipment.
+
+16
+00:00:51.927 --> 00:00:53.750
+Now let's make a change.
+
+17
+00:00:53.850 --> 00:00:58.288
+In Configure, we'll compare a proposed
+loading-area rule with the published
+
+18
+00:00:58.288 --> 00:00:58.692
+baseline.
+
+19
+00:00:58.792 --> 00:01:03.505
+The draft changes conditional to deny, and
+we apply it to this session only.
+
+20
+00:01:03.705 --> 00:01:08.512
+With that revision selected, Monitor
+evaluates four fictional clients.
+
+21
+00:01:08.612 --> 00:01:11.955
+One receives permit, and three receive
+deny.
+
+22
+00:01:12.055 --> 00:01:16.685
+The loading inspector's outcome has
+changed, but the original policy is
+
+23
+00:01:16.685 --> 00:01:17.106
+unchanged.
+
+24
+00:01:17.306 --> 00:01:22.873
+Open an individual event, and the decision
+inspector shows the identity, scope, and
+
+25
+00:01:22.873 --> 00:01:25.015
+other inputs behind the result.
+
+26
+00:01:25.115 --> 00:01:30.192
+The observer's actor type doesn't match
+the receiving rule, so it defaults to
+
+27
+00:01:30.192 --> 00:01:30.583
+deny.
+
+28
+00:01:30.783 --> 00:01:35.527
+For teams considering an integration, our
+fixed-scope assessment focuses on one
+
+29
+00:01:35.527 --> 00:01:39.409
+workflow, up to five spaces, and ten
+agreed cases.
+
+30
+00:01:39.509 --> 00:01:44.364
+You'll receive documented results, a
+written recommendation, and a guided
+
+31
+00:01:44.364 --> 00:01:44.850
+handover.
+
+32
+00:01:45.050 --> 00:01:51.749
+Explore the demo at demo.placeauth.com,
+then visit placeauth.com/assessment.
+
+33
+00:01:51.849 --> 00:01:55.506
+We look forward to discussing your
+deployment requirements.

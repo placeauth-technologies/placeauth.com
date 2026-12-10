@@ -1,0 +1,33 @@
+{
+  "source_revision": "e39c47669fe63591f3cce7406bd560cb19402744",
+  "version": "0.46.0-development",
+  "scope": "Actual service and console, disposable local PostgreSQL 17.12, synthetic data. Separate from December 5 qualification.",
+  "assessment_summary": {
+    "total": 4,
+    "observed": 4,
+    "matched": 4,
+    "different": 0,
+    "blocked": 0,
+    "not_run": 0
+  },
+  "machine_diagnostic": {
+    "policy_outcome": "permit",
+    "policy_revision": 1,
+    "simulation_only": true,
+    "action_authorized": false,
+    "admission_granted": false
+  },
+  "screenshot_source": "Running unmodified commercial service and console; no network mocking or hardcoded UI outcomes",
+  "not_qualified": [
+    "Production deployment",
+    "Hardware integration",
+    "Operational admission",
+    "Container or TLS deployment"
+  ],
+  "observed_at": "2026-12-10T01:33:08.380490+00:00",
+  "source_note": "Source pinned to development revision; text materialized with LF line endings. Application and console behavior were not modified.",
+  "images": {
+    "commercial-assessment.png": "cc94a514fc11f66365f9cd05774468cb3d58b2b406411f4460f5688e5d36c517",
+    "commercial-policy.png": "b62af3e6288df3b19248cda8534c44fb27cfdd1c853c6aa2767309e66802878f"
+  }
+}

@@ -33,7 +33,7 @@ const routes=['/','/assessment/','/design-partners/','/integration/','/why-place
   for(const href of new Set(links)){
    if(href.startsWith('mailto:')){const u=new URL(href);assert.equal(u.pathname,'contact@placeauth.com');continue;}
    if(!href.startsWith(origin))continue;
-   const u=new URL(href,origin);assert.equal((await fetch(u)).status,200,href);
+   const u=new URL(href,origin);assert.equal((await fetch(u,{method:'HEAD'})).status,200,href);
    if(u.hash){await page.goto(u.href);assert.ok(await page.locator('[id]').evaluateAll((nodes,id)=>nodes.some(n=>n.id===id),u.hash.slice(1)),href);}
   }
   await page.goto(origin+'/');await page.setViewportSize({width:1440,height:1000});await page.screenshot({path:'/tmp/placeauth-desktop.png',fullPage:true});

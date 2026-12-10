@@ -1,0 +1,318 @@
+{
+  "id": "745591c7-61b5-4941-a56c-87a8aa32b4cd",
+  "facility_id": "462ab421-40eb-4e1b-888b-e556e00a1a27",
+  "policy_id": "4316c554-cfad-42e1-b7cc-3e7dbe75bbf0",
+  "revision": 1,
+  "title": "Synthetic policy integration evaluation",
+  "customer_reference": "SYNTHETIC-NO-CUSTOMER",
+  "workflow": "Evaluate one inspection workflow across facility scopes.",
+  "scope_note": "Disposable local synthetic evaluation. No customer or hardware deployment.",
+  "created_at": "2026-12-09T20:32:39.267486-05:00",
+  "facility": "Synthetic Warehouse Evaluation",
+  "policy_external_id": "urn:placeauth:synthetic:investor-evaluation",
+  "created_by": "demo_admin",
+  "current_published_revision": 1,
+  "pinned_revision_is_current": true,
+  "policy_document": {
+    "spaces": [
+      {
+        "id": "warehouse",
+        "rules": [],
+        "parent": null
+      },
+      {
+        "id": "receiving",
+        "rules": [
+          {
+            "when": {
+              "purpose": "inventory-training"
+            },
+            "actor": {
+              "types": [
+                "training_robot"
+              ]
+            },
+            "action": {
+              "name": "inspect",
+              "family": "data"
+            },
+            "reason": "Synthetic receiving inspection policy.",
+            "decision": "permit"
+          }
+        ],
+        "parent": "warehouse"
+      },
+      {
+        "id": "loading",
+        "rules": [
+          {
+            "when": {
+              "purpose": "inventory-training"
+            },
+            "actor": {
+              "types": [
+                "training_robot"
+              ]
+            },
+            "action": {
+              "name": "inspect",
+              "family": "data"
+            },
+            "reason": "Synthetic loading inspection policy.",
+            "decision": "conditional",
+            "requires": [
+              "supervisor-review"
+            ]
+          }
+        ],
+        "parent": "warehouse"
+      },
+      {
+        "id": "staff",
+        "rules": [
+          {
+            "when": {
+              "purpose": "inventory-training"
+            },
+            "actor": {
+              "types": [
+                "training_robot"
+              ]
+            },
+            "action": {
+              "name": "inspect",
+              "family": "data"
+            },
+            "reason": "Synthetic staff inspection policy.",
+            "decision": "deny"
+          }
+        ],
+        "parent": "warehouse"
+      }
+    ],
+    "authority": {
+      "id": "synthetic-site",
+      "name": "Synthetic Evaluation Only"
+    },
+    "policy_id": "urn:placeauth:synthetic:investor-evaluation",
+    "root_space": "warehouse",
+    "spp_version": "0.1",
+    "policy_version": 1,
+    "default_decision": "deny"
+  },
+  "cases": [
+    {
+      "id": "dde63c86-fa3e-4ee6-84cf-3f3940528e32",
+      "ordinal": 1,
+      "title": "Receiving inspection",
+      "request": {
+        "actor": {
+          "id": "synthetic-client",
+          "type": "training_robot"
+        },
+        "space": "receiving",
+        "action": {
+          "name": "inspect",
+          "family": "data"
+        },
+        "context": {
+          "purpose": "inventory-training"
+        },
+        "spp_version": "0.1"
+      },
+      "expected": "permit",
+      "status": "observed",
+      "actual": "permit",
+      "matches_expected": true,
+      "observations": [
+        {
+          "id": "94087d84-18db-4ad4-a8e6-65c115e00ae4",
+          "attempt": 1,
+          "recorded_at": "2026-12-09T20:32:39.386606-05:00",
+          "recorded_by": "demo_admin",
+          "decision": {
+            "reason": "Synthetic receiving inspection policy.",
+            "decision": "permit",
+            "requires": [],
+            "policy_id": "urn:placeauth:synthetic:investor-evaluation",
+            "expires_in": 30,
+            "request_id": "assessment:042e3bfe-778e-4095-bb2c-abc614fefe4a",
+            "decision_id": "urn:uuid:79bf5049-088f-4c71-a182-28bc7b892474",
+            "obligations": [],
+            "spp_version": "0.1",
+            "evaluated_at": "2026-12-10T01:32:39.391749Z",
+            "matched_space": "receiving",
+            "policy_version": 1
+          },
+          "blocked_reason": null
+        }
+      ]
+    },
+    {
+      "id": "0d15b5d4-8f34-4293-a99f-f0a63f9adf98",
+      "ordinal": 2,
+      "title": "Loading review required",
+      "request": {
+        "actor": {
+          "id": "synthetic-client",
+          "type": "training_robot"
+        },
+        "space": "loading",
+        "action": {
+          "name": "inspect",
+          "family": "data"
+        },
+        "context": {
+          "purpose": "inventory-training"
+        },
+        "spp_version": "0.1"
+      },
+      "expected": "conditional",
+      "status": "observed",
+      "actual": "conditional",
+      "matches_expected": true,
+      "observations": [
+        {
+          "id": "ec0676f7-b7d9-459a-b3d8-36f7c9b49fad",
+          "attempt": 1,
+          "recorded_at": "2026-12-09T20:32:39.429545-05:00",
+          "recorded_by": "demo_admin",
+          "decision": {
+            "reason": "Synthetic loading inspection policy. Required authorizations must be verified by the deployment before they can satisfy this policy.",
+            "decision": "conditional",
+            "requires": [
+              "supervisor-review"
+            ],
+            "policy_id": "urn:placeauth:synthetic:investor-evaluation",
+            "expires_in": 30,
+            "request_id": "assessment:d4a2ffde-d8d1-49dd-90b4-3c27703fd6bf",
+            "decision_id": "urn:uuid:7cd0a204-e556-45f8-8e73-3dba5675f112",
+            "obligations": [],
+            "spp_version": "0.1",
+            "evaluated_at": "2026-12-10T01:32:39.440093Z",
+            "matched_space": "loading",
+            "policy_version": 1
+          },
+          "blocked_reason": null
+        }
+      ]
+    },
+    {
+      "id": "f1674618-27dc-4e47-af3b-5b1275e812e9",
+      "ordinal": 3,
+      "title": "Staff inspection blocked",
+      "request": {
+        "actor": {
+          "id": "synthetic-client",
+          "type": "training_robot"
+        },
+        "space": "staff",
+        "action": {
+          "name": "inspect",
+          "family": "data"
+        },
+        "context": {
+          "purpose": "inventory-training"
+        },
+        "spp_version": "0.1"
+      },
+      "expected": "deny",
+      "status": "observed",
+      "actual": "deny",
+      "matches_expected": true,
+      "observations": [
+        {
+          "id": "716e9b11-3f51-44a4-bda8-c289f472df18",
+          "attempt": 1,
+          "recorded_at": "2026-12-09T20:32:39.477086-05:00",
+          "recorded_by": "demo_admin",
+          "decision": {
+            "reason": "Synthetic staff inspection policy.",
+            "decision": "deny",
+            "requires": [],
+            "policy_id": "urn:placeauth:synthetic:investor-evaluation",
+            "expires_in": 30,
+            "request_id": "assessment:ac0e3d73-9e6e-459e-8e39-8828828a7962",
+            "decision_id": "urn:uuid:2ba4aaf8-7380-480e-aa6d-74d8fe80ecc8",
+            "obligations": [],
+            "spp_version": "0.1",
+            "evaluated_at": "2026-12-10T01:32:39.484476Z",
+            "matched_space": "staff",
+            "policy_version": 1
+          },
+          "blocked_reason": null
+        }
+      ]
+    },
+    {
+      "id": "26b45822-0114-49b2-9308-c620ba3dacfd",
+      "ordinal": 4,
+      "title": "Unmatched purpose",
+      "request": {
+        "actor": {
+          "id": "synthetic-client",
+          "type": "training_robot"
+        },
+        "space": "receiving",
+        "action": {
+          "name": "inspect",
+          "family": "data"
+        },
+        "context": {
+          "purpose": "different-purpose"
+        },
+        "spp_version": "0.1"
+      },
+      "expected": "deny",
+      "status": "observed",
+      "actual": "deny",
+      "matches_expected": true,
+      "observations": [
+        {
+          "id": "6cfac0de-8b9d-497e-8d07-b6c4f5469e07",
+          "attempt": 1,
+          "recorded_at": "2026-12-09T20:32:39.511107-05:00",
+          "recorded_by": "demo_admin",
+          "decision": {
+            "reason": "No applicable rule; the policy denies by default.",
+            "decision": "deny",
+            "requires": [],
+            "policy_id": "urn:placeauth:synthetic:investor-evaluation",
+            "expires_in": 30,
+            "request_id": "assessment:c6efea8b-c6d5-47ca-8f2c-2d9bd78bf587",
+            "decision_id": "urn:uuid:12a863cb-0412-42af-be27-92b2b8445ab7",
+            "obligations": [],
+            "spp_version": "0.1",
+            "evaluated_at": "2026-12-10T01:32:39.514355Z",
+            "matched_space": null,
+            "policy_version": 1
+          },
+          "blocked_reason": null
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total": 4,
+    "observed": 4,
+    "matched": 4,
+    "different": 0,
+    "blocked": 0,
+    "not_run": 0
+  },
+  "handover": [
+    {
+      "id": "7dfb2937-6858-482d-9abb-d358eeb6b97b",
+      "revision": 1,
+      "recommendation": "Proceed only to a separately agreed controlled integration. Validate caller behavior and operating responsibilities.",
+      "limitations": "Synthetic inputs on a disposable local PostgreSQL 17 installation. No operational admission, robot control, or production qualification.",
+      "recorded_by": "demo_admin",
+      "recorded_at": "2026-12-09T20:32:39.540880-05:00"
+    }
+  ],
+  "generated_at": "2026-12-10T01:32:39.568973+00:00",
+  "scope": "diagnostic assessment only",
+  "action_authorized": false,
+  "admission_granted": false,
+  "certification": false
+}

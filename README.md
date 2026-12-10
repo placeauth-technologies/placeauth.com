@@ -28,3 +28,11 @@ PlaceAuth Foundation independently stewards SPP. The commercial product is optio
 ## Deployment review
 
 The implementation branch is for review. Merge and production rollout are separate. Preserve `wrangler.toml`, existing assets and functional URLs. After deployment, verify all seven routes, original homepage anchors, mail links, video/captions, generated metadata and the separately deployed demo. Do not assume a website merge updates `demo.placeauth.com`.
+
+## Second investor review pass
+
+The homepage now has ten sections, with a single buyer CTA and separate investor path. Actual commercial console screenshots come from a fresh synthetic local PostgreSQL run; provenance and the synthetic assessment export are in `data/`. This observation is separate from the December 5 package qualification and does not qualify production deployment.
+
+The proposed recurring licensing unit is a customer-controlled installation, with facilities and integration scope agreed. This is a buyer-validation hypothesis, not an approved rate card or license grant. The integration page distinguishes implemented diagnostics from controlled caller evaluation, future operational integration and production acceptance gates.
+
+`evaluation-kit/` contains the public standard-library reviewer client and participation templates. `scripts/build_evaluation_kit.py` creates the deterministic downloadable ZIP; the site builder includes it automatically. It calls the existing public endpoints and records actual results, rather than implementing a policy engine. Run `python3 scripts/check_evaluation_kit.py` with the matching platform source alongside this repository to exercise it against the real local evaluator. A founder run must remain labeled internal; independent validation requires a separate reviewer.

@@ -16,6 +16,8 @@ def footer():
 
 def render():
     import re
+    from build_evaluation_kit import build
+    build()
     for template in sorted((ROOT / 'templates').glob('*.html')):
         name = template.stem
         route = '/' if name == 'home' else f'/{name}/'

@@ -1,5 +1,6 @@
 """Validate generated content, local destinations and reviewed evidence without network access."""
 import json
+import hashlib
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote, parse_qs
@@ -47,6 +48,12 @@ def main():
     assert status['archive_sha256']==qual['archive_sha256']
     assert status['qualification_date']==qual['qualification_date']
     assert status['cases']['matched']==qual['checks']['assessment_and_handover']['matched']
+    observation=json.loads((ROOT/'data/commercial-workspace-observation.json').read_text())
+    for name,digest in observation['images'].items():
+        assert hashlib.sha256((ROOT/'assets'/name).read_bytes()).hexdigest()==digest, name
+    report=json.loads((ROOT/'data/synthetic-workspace-assessment.json').read_text())
+    assert report['summary']==observation['assessment_summary']
+    assert report['action_authorized'] is False and report['admission_granted'] is False
     print('PASS: deterministic build, seven routes, canonicals, unique IDs, local links/assets/anchors, inquiry subjects and qualification consistency.')
 
 if __name__=='__main__': main()

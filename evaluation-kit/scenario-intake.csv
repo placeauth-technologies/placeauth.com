@@ -1,0 +1,2 @@
+case_id,workflow,actor_type,space,action_family,action_name,purpose,policy_revision,expected_outcome,expected_requirement,policy_owner,technical_owner,notes
+example-01,SYNTHETIC inspection,training_robot,receiving,data,inspect,inventory-training,1,permit,,,,Synthetic example only; replace through agreed scope

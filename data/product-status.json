@@ -1,0 +1,16 @@
+{
+  "development_version": "0.46.0-development",
+  "qualified_package": "0.46.0-development-r2",
+  "qualification_date": "2026-12-05",
+  "qualification_scope": "Bounded fictional Linux-userland qualification; not production or customer acceptance",
+  "platform_revision": "e39c47669fe63591f3cce7406bd560cb19402744",
+  "qualification_source": "docs/operations/CUSTOMER-PILOT-QUALIFICATION-0.46.md",
+  "qualification_blob": "b9dbb6f4b1ada99e57c96d28d8ac1fb6b926f7a2",
+  "archive_sha256": "987271aaa5ba927cc1875d15a7ebb48804eb6373418b764751ea94a34391196c",
+  "cases": {
+    "total": 3,
+    "matched": 3
+  },
+  "public_demo_version": "0.39.0-development",
+  "reviewed_on": "2026-12-09"
+}

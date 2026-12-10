@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "scope": "fictional Linux-userland qualification, not production or customer acceptance",
+  "qualification_date": "2026-12-05",
+  "qualified_package": "0.46.0-development-r2",
+  "archive_sha256": "987271aaa5ba927cc1875d15a7ebb48804eb6373418b764751ea94a34391196c",
+  "checks": {
+    "clean_install": true,
+    "assessment_and_handover": {
+      "total": 3,
+      "observed": 3,
+      "matched": 3,
+      "different": 0,
+      "blocked": 0,
+      "not_run": 0
+    },
+    "licensed_sdk_diagnostic": {
+      "outcome": "permit",
+      "revision": 1
+    },
+    "backup_and_isolated_recovery": {
+      "assessment_counts_preserved": [
+        "1",
+        "3",
+        "3",
+        "1"
+      ],
+      "recovered_sessions": 0,
+      "recovered_active_machine_credentials": 0,
+      "source_report_readable": true
+    }
+  },
+  "limitations": [
+    "Fictional inputs only",
+    "Bounded Linux-userland exercise, not customer acceptance",
+    "No operational admission or physical action permission",
+    "No production or safety qualification"
+  ]
+}

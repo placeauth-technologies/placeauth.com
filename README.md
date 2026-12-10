@@ -1,43 +1,30 @@
 # PlaceAuth Technologies
 
-**Operational policy software for autonomous systems.**
+The authorization layer for physical AI. This repository serves the static commercial site for **PlaceAuth Technologies, Inc.** through the existing GitHub / Cloudflare Pages project. It does not deploy the separate public demo or commercial platform.
 
-PlaceAuth Technologies is developing software to help facilities express place-specific operating requirements and help autonomous systems evaluate those requirements before acting.
+The working pre-1.0 implementation is available for controlled technical evaluation. See [public evidence](https://placeauth.com/evidence/) for the distinction between the current development branch, the bounded qualified package, and the public showcase edition. Production acceptance and operational admission remain outside that qualification.
 
-> May an actor perform an action in a space under a given context?
+## Editing and verification
 
-## What we are building
+- Edit page sources in `templates/`, shared navigation in `scripts/build_site.py`, and existing CSS in `styles.css`.
+- Product status is centralized in `data/product-status.json`. Its identifiers refer to the reviewed private qualification source. Update it only after reviewing the corresponding version, source artifact and qualification scope; changing `VERSION` alone does not qualify a release. Keep the separate qualified package and public-demo fields.
+- `data/qualification-summary.json` is a deliberately scoped public extract, not the complete private qualification archive. `data/diagnostic-result.json` is the captured synthetic SDK observation, a subset of the machine endpoint response.
+- Run `python3 scripts/build_site.py` and commit the generated pages. Cloudflare continues serving repository-root static output without a framework, application server or required build command.
+- Run `python3 scripts/check_content.py` to check output drift, local links, anchors, metadata, inquiry paths and evidence consistency.
+- Run `npm ci`, `npx playwright install chromium`, then `npm run test:browser` for Chromium checks at 1440, 768, 390 and 320 pixels. `CHROMIUM_PATH` can select an installed compatible browser. The workflow runs these checks on pushes and pull requests.
 
-The PlaceAuth Platform is under development. Its planned areas include:
+Preview with `python3 -m http.server 8080` from this directory. No package installation is needed to serve the site. The MP4 walkthrough, captions, official logo and assessment prospectus are retained.
 
-- **Policy evaluation** — evaluate an actor, action, space, and context against versioned requirements, with an inspectable decision.
-- **Admission workflows** — organize requirements, evidence, qualification status, and time-bounded operating profiles.
-- **Administration and history** — manage policy and review the context behind a decision.
-- **Operational integrations** — connect policy decisions to robotics, fleet, and facility systems.
+## Inquiry handling
 
-Product scope and availability will be published as development progresses. This README does not claim that the Platform is generally available, certified, or production-ready.
+The existing mailbox is `contact@placeauth.com`. Technical, design-partner, assessment and investor CTAs use distinct subjects. The design-partner CTA prefills only the requested contact and workflow fields in the visitor's email client. No form endpoint, tracking or automated submission is introduced. Sending and delivery depend on the visitor's mail client and existing mailbox; browser checks validate the links rather than sending test messages.
 
-## An open protocol, independently stewarded
+## Commercial and institutional boundaries
 
-The Spatial Policy Protocol (SPP) describes a structured way to express and evaluate place-originated operating requirements. SPP is independently stewarded by **PlaceAuth Foundation**, a separate organization. PlaceAuth Technologies is an independent commercial company; it does not own or control Foundation governance.
+The $1,500 assessment retains one facility, one workflow, up to five spaces and ten cases, $750 booking / $750 after review, a target of five business days after prerequisites, one handover and one correction round. Scope and terms must be confirmed in writing. Integration, pilot and recurring licensing stages are proposed separately, not published subscriptions or current revenue.
 
-SPP's scope is policy semantics. It does not define geometry, maps, localization, route planning, robot identity, physical enforcement, or safety certification. Commercial PlaceAuth software is not required to use SPP.
+PlaceAuth Foundation independently stewards SPP. The commercial product is optional for protocol use; contributors are not represented as endorsers or commercial partners. This change does not alter normative SPP, Foundation repositories or evaluator semantics. Public copy makes no patent ownership or granted patent claims. Ownership, assignments and applicable licensing arrangements require verified records before adding claims.
 
-See the protocol repository for the current specifications, release status, and project boundaries: [PlaceAuth/spatial-policy-protocol](https://github.com/PlaceAuth/spatial-policy-protocol).
+## Deployment review
 
-## About this repository
-
-This repository contains the public website for PlaceAuth Technologies. The site is a static HTML, CSS, and JavaScript project deployed from GitHub through Cloudflare.
-
-The [integration assessment page](https://placeauth.com/assessment/) describes the introductory fixed-scope engagement; its downloadable prospectus is stored in `assets/PlaceAuth-Assessment-Prospectus.pdf`. The [two-minute walkthrough](https://placeauth.com/#walkthrough) uses a local MP4, poster and English WebVTT captions. The [interactive demo](https://demo.placeauth.com) is a separate fictional diagnostic showcase, not a customer deployment.
-
-To preview locally, open `index.html` in a browser or run a local static file server from the repository root. No package installation or build step is required for the static site.
-
-When changing public copy, preserve the distinction between the commercial company and PlaceAuth Foundation, describe products according to their actual development status, and avoid unsupported claims of adoption, endorsement, certification, or production readiness.
-
-## Links
-
-- Website: [placeauth.com](https://placeauth.com)
-- PlaceAuth Foundation: [placeauth.org](https://placeauth.org)
-- Spatial Policy Protocol: [GitHub repository](https://github.com/PlaceAuth/spatial-policy-protocol)
-- Contact: [Contact](https://placeauth.com/contact/)
+The implementation branch is for review. Merge and production rollout are separate. Preserve `wrangler.toml`, existing assets and functional URLs. After deployment, verify all seven routes, original homepage anchors, mail links, video/captions, generated metadata and the separately deployed demo. Do not assume a website merge updates `demo.placeauth.com`.

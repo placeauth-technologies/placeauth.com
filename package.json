@@ -1,0 +1,6 @@
+{
+  "name": "placeauth-commercial-website",
+  "private": true,
+  "scripts": {"build": "python3 scripts/build_site.py", "check": "python3 scripts/check_content.py", "test:browser": "node scripts/check_site.cjs"},
+  "devDependencies": {"playwright": "1.62.1"}
+}

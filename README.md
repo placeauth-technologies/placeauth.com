@@ -39,4 +39,4 @@ The proposed recurring licensing unit is a customer-controlled installation, wit
 
 ## Visual hierarchy refresh
 
-`visual.css` supplies the blue/teal brand treatment across all seven routes: a split hero with a clearly labeled synthetic policy illustration, stronger section contrast, larger product screenshots, emphasized assessment pricing, and more readable typography. The original stylesheet and deployment architecture remain intact. Section numbers are generated from template order. The illustration links to the actual demo and is not presented as a live evaluation result. Desktop/mobile layout checks and local stylesheet destination checks cover the refresh.
+`visual.css` extends the original hero’s dark architectural design across all seven routes: near-black surfaces, thin structural rules, restrained blue/teal accents and clear type. The original full-width city-grid hero is preserved. Product screens, assessment pricing and evidence receive emphasis through size, placement and contrast. The rejected split-hero, bright-gradient and rounded-card treatment is removed. Desktop/mobile checks cover all routes.

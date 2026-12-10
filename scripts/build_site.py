@@ -26,6 +26,10 @@ def render():
         source = re.sub(r'<header class="site-header">.*?</header>', lambda _: header(route), source, flags=re.S)
         source = re.sub(r'<footer class="site-footer">.*?</footer>', lambda _: footer(), source, flags=re.S)
         source = source.replace('<main>', '<main id="main">').replace('styles.css?v=mobile-video-2', 'styles.css?v=investor-readiness-1')
+        source = source.replace('</head>', '<link rel="stylesheet" href="/visual.css?v=brand-expression-1">\n</head>')
+        source = re.sub(r'<body([^>]*)>', lambda m: '<body'+m[1]+' data-page="'+name+'">', source, count=1)
+        count = iter(range(1, 50))
+        source = re.sub(r'<div class="section-heading">', lambda _: '<div class="section-heading" data-section="'+str(next(count)).zfill(2)+'">', source)
         source = source.replace('{{development_version}}', STATUS['development_version']).replace('{{qualified_package}}', STATUS['qualified_package']).replace('{{qualification_date}}', STATUS['qualification_date']).replace('{{public_demo_version}}', STATUS['public_demo_version'])
         assert '{{' not in source, f'Unresolved token: {template}'
         target.parent.mkdir(exist_ok=True)

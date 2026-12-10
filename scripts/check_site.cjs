@@ -36,7 +36,7 @@ const routes=['/','/assessment/','/design-partners/','/integration/','/why-place
    const u=new URL(href,origin);assert.equal((await fetch(u,{method:'HEAD'})).status,200,href);
    if(u.hash){await page.goto(u.href);assert.ok(await page.locator('[id]').evaluateAll((nodes,id)=>nodes.some(n=>n.id===id),u.hash.slice(1)),href);}
   }
-  await page.goto(origin+'/');await page.setViewportSize({width:1440,height:1000});await page.screenshot({path:'/tmp/placeauth-desktop.png',fullPage:true});
+  await page.goto(origin+'/');await page.setViewportSize({width:1440,height:1000});await page.screenshot({path:'/tmp/placeauth-desktop.png',fullPage:true});await page.screenshot({path:'/tmp/placeauth-hero.png'});
   await page.setViewportSize({width:390,height:844});await page.screenshot({path:'/tmp/placeauth-mobile.png',fullPage:true});
   assert.deepEqual(errors,[]);console.log('PASS: seven routes at four viewport widths; no overflow, script errors or duplicate IDs; mobile navigation, local links, anchors, canonicals and email inquiries.');
  }finally{if(browser)await browser.close();server.kill();}

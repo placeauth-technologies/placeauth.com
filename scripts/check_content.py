@@ -20,6 +20,7 @@ class Page(HTMLParser):
         if tag=='a' and 'href' in a: self.links.append(a['href'])
         if tag in ('img','script','source','track') and 'src' in a: self.assets.append(a['src'])
         if tag=='link' and a.get('rel')=='canonical': self.canonical.append(a['href'])
+        if tag=='link' and a.get('rel')=='stylesheet': self.assets.append(a['href'])
 
 def main():
     files=[ROOT/'index.html', *sorted(ROOT.glob('*/index.html')), ROOT/'sitemap.xml']

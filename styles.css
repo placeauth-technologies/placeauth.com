@@ -338,5 +338,3 @@ main section:not(.hero) p { text-wrap:pretty; }
 .founder-heading { text-wrap:balance; }
 .proof-jump { display:inline-block; margin:.7rem 0 0; }
 @media(max-width:760px) { .company-split,.stack-flow { grid-template-columns:minmax(0,1fr); } }
-
-.technical-protocol-name{display:block;color:#0369a1}

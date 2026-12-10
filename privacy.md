@@ -2,7 +2,7 @@
 
 **Effective date:** 12/1/2026
 
-This Privacy Policy explains how PlaceAuth Technologies LLC (“PlaceAuth,” “we,” “us,” or “our”) handles personal information when you visit **placeauth.com**, contact us, or use our commercial software, APIs, support, or related services (the “Services”).
+This Privacy Policy explains how PlaceAuth Technologies, Inc. (“PlaceAuth,” “we,” “us,” or “our”) handles personal information when you visit **placeauth.com**, contact us, or use our commercial software, APIs, support, or related services (the “Services”).
 
 Publish this policy only after confirming it matches the actual website setup, product architecture, vendors, and data practices.
 
@@ -91,6 +91,6 @@ We may update this policy as our practices or legal requirements change. We will
 
 For privacy questions or requests:
 
-**PlaceAuth Technologies LLC**  
+**PlaceAuth Technologies, Inc.**  
 23087 Gray Ave, Port Charlotte, FL 33980  
 Email: contact@placeauth.com

@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+PlaceAuth spatial authorization walkthrough. Fictional scenarios and simulated client responses.
+
+00:00:04.000 --> 00:00:10.000
+A fictional training robot requests an inventory inspection in a staff-only area.
+
+00:00:10.000 --> 00:00:16.000
+Revision 1 denies the request. The sandbox evaluation is still pending.
+
+00:00:16.000 --> 00:00:24.000
+The request is unchanged. The proposed staff rule returns PERMIT.
+
+00:00:24.000 --> 00:00:30.000
+Compare a session-only sandbox outcome with the published baseline.
+
+00:00:30.000 --> 00:00:36.000
+Follow a fictional fleet request to its decision and simulated client response.
+
+00:00:36.000 --> 00:00:42.000
+Inspect example component status, maintenance evidence and scenario events.
+
+00:00:42.000 --> 00:00:47.000
+Discuss an integration assessment at placeauth.com/assessment/.

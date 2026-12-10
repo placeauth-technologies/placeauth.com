@@ -2,7 +2,7 @@
 
 **Effective date:** 12/1/2026
 
-These Terms of Service (“Terms”) apply to your use of the PlaceAuth Technologies website and any commercial software, hosted services, APIs, documentation, or support that PlaceAuth Technologies LLC (“PlaceAuth,” “we,” “us,” or “our”) makes available under these Terms (together, the “Services”).
+These Terms of Service (“Terms”) apply to your use of the PlaceAuth Technologies website and any commercial software, hosted services, APIs, documentation, or support that PlaceAuth Technologies, Inc. (“PlaceAuth,” “we,” “us,” or “our”) makes available under these Terms (together, the “Services”).
 
 By accessing or using the Services, you agree to these Terms. If you use the Services for an organization, you represent that you are authorized to accept these Terms on its behalf. If you do not agree, do not use the Services.
 
@@ -115,6 +115,6 @@ These Terms and any applicable order or written agreement form the entire agreem
 
 ## 17. Contact
 
-**PlaceAuth Technologies LLC**  
+**PlaceAuth Technologies, Inc.**  
 23087 Gray Ave, Port Charlotte, FL 33980 
 Email: [contact@placeauth.com](mailto:contact@placeauth.com)

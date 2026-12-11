@@ -9,7 +9,7 @@
   <meta property="og:title" content="PlaceAuth Technologies">
   <meta property="og:description" content="See how PlaceAuth models facility rules and checks robot requests against them, alongside your existing systems.">
   <link rel="icon" href="./placeauth-emblem-light.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=walkthrough-preview-1">
+  <link rel="stylesheet" href="styles.css?v=light-spatial-core-1">
 </head>
 <body class="commercial-home">
   <header class="site-header"><div class="container header-inner">
@@ -19,7 +19,7 @@
     <button class="mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-navigation"><span class="menu-bars" aria-hidden="true">☰</span></button>
   </div><nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation" hidden><a href="/" aria-current="page">Home</a><a href="/#platform">Platform</a><a href="/solutions/robotics-integrators/">Solutions</a><a href="/assessment/">Assessment</a><a href="/#company">Company</a><a href="https://demo.placeauth.com">Free walkthrough</a></nav></header>
   <main>
-    <section class="hero" id="home"><div class="city-grid" aria-hidden="true"><div class="city-grid-lines"></div><div class="city-blocks" id="city-blocks"></div><div class="scope-outline scope-one"></div><div class="scope-outline scope-two"></div><div class="city-coordinate">PLACE / CONTEXT / POLICY<br>41° 52' 55.2" N &nbsp; 87° 37' 40.1" W</div><div class="city-scale"><i></i> OPERATIONAL SCOPE <b>01—04</b></div></div>
+    <section class="hero" id="home"><div class="city-grid" aria-hidden="true"><div class="city-grid-lines"></div><div class="city-blocks" id="city-blocks"></div><div id="spatial-core" class="live-spatial-core" role="img" aria-label="Animated PlaceAuth emblem"><img class="live-spatial-static" src="placeauth-emblem-light.png" alt="PlaceAuth emblem"></div><div class="scope-outline scope-one"></div><div class="scope-outline scope-two"></div><div class="city-coordinate">PLACE / CONTEXT / POLICY<br>41° 52' 55.2" N &nbsp; 87° 37' 40.1" W</div><div class="city-scale"><i></i> OPERATIONAL SCOPE <b>01—04</b></div></div>
       <div class="container hero-content"><div class="hero-kicker"><span class="status-dot"></span> PLACEAUTH PLATFORM · FOR ROBOTICS TEAMS</div><h1>Your facility rules.<br><span>Every robot request.</span></h1><p class="hero-lede">Model the rules that vary from one customer facility to another. PlaceAuth checks robot requests against those rules and shows the decision and its reason, alongside your existing fleet and facility systems.</p><div class="hero-actions"><a href="mailto:sales@placeauth.com?subject=Request%20a%20Free%20Product%20Walkthrough" class="button button-primary">Request a Free Product Walkthrough</a><a href="https://demo.placeauth.com" class="button button-ghost">Explore the interactive demo</a></div><div class="hero-footnote"><span>WORKING PRODUCT MVP</span><i></i><span>FICTIONAL PUBLIC DEMO</span><i></i><span>INTEGRATOR ASSESSMENTS AVAILABLE</span></div></div>
       <a href="#overview" class="scroll-cue" aria-label="Scroll to overview"><span aria-hidden="true">↓</span><span>SCROLL TO EXPLORE</span></a><span class="edge-label">PLACEAUTH / TECHNOLOGIES</span>
     </section>
@@ -49,5 +49,6 @@
   </main>
   <footer class="site-footer"><div class="container footer-top"><div><a class="brand brand-light" href="#home" aria-label="PlaceAuth Technologies home"><img class="brand-mark" src="./placeauth-emblem-light.png" alt=""><span class="brand-copy"><span class="brand-name">placeauth</span><span class="brand-subtitle">TECHNOLOGIES</span></span></a><p class="footer-tagline">Facility rules for <span>autonomous operations.</span></p></div><div class="footer-links"><div><span class="footer-label">EXPLORE</span><a href="#platform">Platform</a><a href="/solutions/robotics-integrators/">Robotics integrators</a><a href="https://demo.placeauth.com">Interactive demo</a><a href="/assessment/">Integration assessment</a><a href="#technology">Technology</a><a href="#company">Company</a></div><div><span class="footer-label">ORGANIZATIONS</span><a href="https://placeauth.org" target="_blank" rel="noreferrer">PlaceAuth Foundation ↗</a><a href="https://github.com/placeauth/spatial-policy-protocol/blob/main/spec/SPP-0.1.md" target="_blank" rel="noreferrer">Normative SPP specification ↗</a></div></div></div><div class="container footer-bottom"><span>© <span id="year"></span> PlaceAuth Technologies, Inc. All rights reserved.</span><span>Independent commercial software company · <a href="https://placeauth.org" target="_blank" rel="noreferrer">Foundation stewardship is independent</a></span></div></footer>
   <script src="app.js" defer></script>
+  <script type="module" src="hero-spatial-core.js"></script>
 </body>
 </html>

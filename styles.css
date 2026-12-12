@@ -317,3 +317,32 @@ body{background:#050608}main{background:#fff}
   #home .hero-content { padding-right: min(40vw, 510px); }
   #home .hero-footnote { flex-wrap: wrap; row-gap: 9px; }
 }
+
+/* Robotics integrator promotion */
+.integrator-layout{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+.integrator-copy h2{font-size:clamp(36px,3.7vw,54px);letter-spacing:-.05em;line-height:1.06;margin:18px 0}
+.integrator-copy h2 span{display:block;color:#2563eb}
+.integrator-copy p{max-width:49ch;color:#455b70;font-size:17px;line-height:1.6;margin:0 0 25px}
+.integrator-copy .button{font-size:14px;min-height:46px;text-align:center}
+.integrator-plan{margin:0;background:#091828;color:#fff;border-radius:14px;overflow:hidden}
+.integrator-plan figcaption,.route-key{display:flex;align-items:center;justify-content:space-between;padding:16px 5%;font-size:clamp(12px,1.2vw,16px);font-weight:700}
+.integrator-plan figcaption span{color:#b8cce1;font-size:.82em;font-weight:400}
+.integrator-plan svg{width:100%;display:block}
+.route-key{justify-content:center;gap:6%;font-size:clamp(11px,1vw,14px);font-weight:400;color:#dbeafe}
+.route-key span:before{content:"";display:inline-block;width:1.6em;border-top:3px solid #57e3c2;vertical-align:middle;margin-right:.55em}
+.route-key span+span:before{border-top:3px dashed #ffd080}
+@media(prefers-reduced-motion:no-preference){
+  .integrator-plan .approval-route{animation:integrator-route 1.4s linear infinite}
+}
+@keyframes integrator-route{to{stroke-dashoffset:-28}}
+.integrator-benefits{display:flex;justify-content:space-evenly;align-items:center;list-style:none;padding:24px 0 0;margin:42px 0 0;border-top:1px solid var(--line);font-size:clamp(13px,1.25vw,16px);font-weight:600;text-align:center;color:#233c54}
+.integrator-benefits li{flex:1;padding:0 6px;text-wrap:balance}
+.integrator-benefits li+li{border-left:1px solid var(--line)}
+.integrator-benefits li:before{content:"✓";color:#2563eb;margin-right:9px}
+@media(max-width:800px){
+  .integrator-layout{grid-template-columns:1fr;gap:30px;max-width:560px;margin:auto}
+  .integrator-copy h2{font-size:clamp(30px,8.8vw,44px)}
+  .integrator-copy p{font-size:16px}
+  .integrator-benefits{margin-top:28px;padding-top:18px;font-size:clamp(11px,3vw,14px);line-height:1.45}
+  .integrator-benefits li:before{display:block;margin:0 0 4px}
+}

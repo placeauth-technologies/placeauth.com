@@ -30,7 +30,55 @@
     <section class="decision-flow section-pad" aria-labelledby="decision-flow-title"><div class="container"><div class="flow-heading"><span class="eyebrow">HOW IT WORKS</span><h2 id="decision-flow-title">How <span class="closing-brand">PlaceAuth</span> checks a robot request.</h2><p>Each check starts with a robot task and a location. PlaceAuth applies the facility rules and explains the result.</p></div><div class="flow-grid"><article class="flow-card"><div class="flow-step"><b>01</b> <span>REQUEST CONTEXT</span></div><h3>Describe the action</h3><p>Your software sends who is making the request, what they want to do, and where.</p></article><article class="flow-card"><div class="flow-step"><b>02</b> <span>APPLY POLICY</span></div><h3>Check the facility rules</h3><p>PlaceAuth checks the request against the published rules for that location.</p></article><article class="flow-card"><div class="flow-step"><b>03</b> <span>RETURN A RESULT</span></div><h3>See the result</h3><p>See whether the rules permit, deny, or set conditions on the request, and why.</p></article></div><div class="flow-note"><span>INTEGRATION BOUNDARY</span><p>Your fleet or facility software decides how to use the result and remains responsible for equipment control.</p></div></div></section>
     <section class="dark-band section-pad" id="technology"><div class="container dark-band-layout"><div><span class="eyebrow">TECHNOLOGY · SPATIAL POLICY PROTOCOL</span><h2>Open protocol.<br><span>Independent product.</span></h2></div><div class="dark-band-copy"><p>SPP defines how a place can express machine-operational requirements and how an autonomous system can evaluate whether and how it may operate there. PlaceAuth Foundation independently stewards the protocol; PlaceAuth Technologies develops commercial software separately.</p><div class="hero-actions"><a href="https://github.com/placeauth/spatial-policy-protocol/blob/main/spec/SPP-0.1.md" class="button button-outline" target="_blank" rel="noreferrer">Read the normative SPP 0.1 specification <span aria-hidden="true">↗</span></a><a href="https://placeauth.org" class="text-link" target="_blank" rel="noreferrer">Visit PlaceAuth Foundation <span aria-hidden="true">↗</span></a></div></div></div></section>
     <details class="technical-status container"><summary>Technical status and product boundaries</summary><div class="status-section"><div class="status-layout"><div><span class="eyebrow">CURRENT STATUS · 9 DECEMBER 2026</span><h2>Working MVP, available for evaluation.</h2><p>The commercial Platform is in controlled pre-1.0 development. Evaluation access is arranged directly with PlaceAuth; production deployment, operational admission and physical system control are not offered as qualified capabilities.</p><div class="validation-callout"><span class="eyebrow">DATED DEVELOPMENT QUALIFICATION · 5 DECEMBER 2026</span><strong>3 of 3 fictional cases matched expected outcomes</strong><p>In a bounded Linux-userland qualification of 0.46.0-development, one fictional facility produced the expected permit, conditional and deny results. This was a software engineering check, not a customer deployment, production qualification, or evidence of customer traction.</p></div><a href="https://demo.placeauth.com" class="text-link">Explore the live public demo <span aria-hidden="true">→</span></a></div><div class="status-panel"><div class="status-panel-head"><span>DOCUMENTED PRODUCT SCOPE</span><span class="live-indicator">0.46.0-DEVELOPMENT</span></div><div class="roadmap-row"><span class="roadmap-number">01</span><div><strong>Policy workspace</strong><small>Versioned policies, published revisions and decision history</small></div><span class="roadmap-state">EVALUATION</span></div><div class="roadmap-row"><span class="roadmap-number">02</span><div><strong>Evidence &amp; reviews</strong><small>Signed evidence and administrative review records</small></div><span class="roadmap-state">LIMITED</span></div><div class="roadmap-row"><span class="roadmap-number">03</span><div><strong>Assessment workspace</strong><small>Diagnostic cases, recorded results and handover export</small></div><span class="roadmap-state">BOUNDED CHECK</span></div><div class="roadmap-row"><span class="roadmap-number">04</span><div><strong>Integration</strong><small>Assessment and controlled customer-hosted evaluation</small></div><span class="roadmap-state">SCOPED</span></div></div></div></div></details>
-    <section class="applications-strip section-pad" id="applications"><div class="container"><div class="section-heading"><span class="eyebrow">SOLUTIONS · ROBOTICS INTEGRATORS</span><h2>Start with one customer facility workflow.</h2><p>Explore a fictional warehouse example, see genuine PlaceAuth product screens and review a proposed integration boundary.</p><a href="/solutions/robotics-integrators/" class="button button-primary">Explore the integrator solution</a></div></div></section>
+    <section class="applications-strip section-pad" id="applications">
+      <div class="container">
+        <div class="integrator-layout">
+          <div class="integrator-copy">
+            <span class="eyebrow">SOLUTIONS · ROBOTICS INTEGRATORS</span>
+            <h2>One integration. <span>Consistent spatial authorization.</span></h2>
+            <p>Bring policy-driven access control to existing robotics deployments without replacing fleet management or navigation infrastructure.</p>
+            <a href="/solutions/robotics-integrators/" class="button button-primary">Explore the integrator solution</a>
+          </div>
+          <figure class="integrator-plan">
+            <figcaption>Facility access <span>Illustrative schematic</span></figcaption>
+            <svg viewBox="0 0 480 270" role="img" aria-label="An autonomous mobile robot travels through authorized receiving toward a conditional checkpoint. Entry to packing requires approval. The restricted lab is off route.">
+              <defs>
+                <pattern id="floor-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#284360" stroke-width=".8"/></pattern>
+                <g id="rack" fill="#234057" stroke="#547589"><rect width="72" height="18" rx="2"/><path d="M18 0v18M36 0v18M54 0v18"/></g>
+              </defs>
+              <rect width="480" height="270" fill="url(#floor-grid)"/>
+              <path fill="#14b8a61a" stroke="#40d9bc" d="M15 16H231V132H285V254H15Z"/>
+              <rect x="249" y="16" width="216" height="99" fill="#fb718516" stroke="#fb8192"/>
+              <rect x="303" y="132" width="162" height="122" fill="#ffbe4614" stroke="#fac567" stroke-dasharray="5 3"/>
+              <g font-size="17" font-weight="bold">
+                <text x="31" y="44" fill="#65e6c8">Authorized</text>
+                <text x="265" y="44" fill="#ff95a3">Restricted</text>
+                <text x="318" y="160" fill="#ffd080">Conditional</text>
+              </g>
+              <g fill="#cadbea" font-size="15"><text x="31" y="64">Receiving</text><text x="265" y="64">Lab</text><text x="318" y="180">Packing</text></g>
+              <use href="#rack" x="32" y="82"/><use href="#rack" x="32" y="112"/>
+              <use href="#rack" x="32" y="142"/><use href="#rack" x="32" y="172"/>
+              <use href="#rack" x="265" y="80"/><use href="#rack" x="350" y="80"/>
+              <g transform="translate(432 50)" stroke="#ff95a3" stroke-width="2" fill="none"><rect x="-9" y="-3" width="18" height="14" rx="2"/><path d="M-5-3v-5a5 5 0 0 1 10 0v5"/></g>
+              <path d="M47 222H142Q158 222 158 206V171Q158 155 174 155H198Q214 155 214 171V201Q214 217 230 217H294" stroke="#57e3c2" fill="none" stroke-width="4"/>
+              <circle cx="47" cy="222" r="6" fill="#122739" stroke="#57e3c2" stroke-width="3"/>
+              <path class="approval-route" d="M307 217H425" stroke="#ffd080" stroke-width="4" stroke-dasharray="8 6"/>
+              <path fill="#ffd080" d="M435 217l-13-8v16Z"/>
+              <path fill="#152436" stroke="#ffd080" stroke-width="2" d="M294 205l12 12-12 12-12-12Z"/>
+              <g transform="translate(184 155)">
+                <circle r="27" fill="#388bff35" stroke="#69b8ff"/>
+                <rect x="-13" y="-18" width="26" height="36" rx="6" fill="#6697bf"/>
+                <rect x="-20" y="-14" width="40" height="28" rx="7" fill="#ecf6ff"/>
+                <circle cx="-5" r="8" fill="#122740"/><circle cx="-5" r="4" fill="#419aff"/>
+                <path stroke="#2563eb" stroke-width="4" d="M13-8V8"/>
+              </g>
+            </svg>
+            <div class="route-key"><span>Approved route</span><span>Requires approval</span></div>
+          </figure>
+        </div>
+        <ul class="integrator-benefits"><li>Vendor neutrality</li><li>Policy-driven authorization</li><li>Auditable decisions</li></ul>
+      </div>
+    </section>
     <section class="company-section section-pad" id="company">
       <div class="container company-layout">
         <div class="company-intro">

@@ -331,7 +331,7 @@ body{background:#050608}main{background:#fff}
 .integrator-copy h2 span{display:block}
 .integrator-copy p{max-width:49ch;color:#455b70;font-size:17px;line-height:1.6;margin:0 0 25px}
 .integrator-copy .button{font-size:14px;min-height:46px;text-align:center}
-.integrator-plan{margin:0;background:#091828;color:#fff;border-radius:14px;overflow:hidden}
+.integrator-plan{margin:0;background:#091828;color:#fff;border-radius:0;overflow:hidden}
 .integrator-plan figcaption,.route-key{display:flex;align-items:center;justify-content:space-between;padding:16px 5%;font-size:clamp(12px,1.2vw,16px);font-weight:700}
 .integrator-plan figcaption span{color:#b8cce1;font-size:.82em;font-weight:400}
 .integrator-plan svg{width:100%;display:block}

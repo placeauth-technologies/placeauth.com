@@ -9,15 +9,15 @@
   <meta property="og:title" content="PlaceAuth Technologies">
   <meta property="og:description" content="See how PlaceAuth models facility rules and checks robot requests against them, alongside your existing systems.">
   <link rel="icon" href="./placeauth-emblem-light.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=966651d430c1">
+  <link rel="stylesheet" href="styles.css?v=studio02">
 </head>
 <body class="commercial-home">
   <header class="site-header"><div class="container header-inner">
     <a class="brand" href="/" aria-label="PlaceAuth Technologies home"><img class="brand-mark" src="./placeauth-emblem-light.png" alt=""><span class="brand-copy"><span class="brand-name">placeauth</span><span class="brand-subtitle">TECHNOLOGIES</span></span></a>
-    <nav class="desktop-nav" aria-label="Main navigation"><a href="/" aria-current="page">Home</a><a href="/#platform">Platform</a><a href="/solutions/robotics-integrators/">Solutions</a><a href="/assessment/">Assessment</a><a href="/#company">Company</a></nav>
+    <nav class="desktop-nav" aria-label="Main navigation"><a href="/" aria-current="page">Home</a><a href="/#platform">Platform</a><a href="/solutions/robotics-integrators/">Solutions</a><a href="/assessment/">Assessment</a><a href="/#company">Company</a><a href="https://studio.placeauth.com/">Studio ↗</a></nav>
     <a class="header-cta" href="https://demo.placeauth.com">Free walkthrough</a>
     <button class="mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-navigation"><span class="menu-bars" aria-hidden="true">☰</span></button>
-  </div><nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation" hidden><a href="/" aria-current="page">Home</a><a href="/#platform">Platform</a><a href="/solutions/robotics-integrators/">Solutions</a><a href="/assessment/">Assessment</a><a href="/#company">Company</a><a href="https://demo.placeauth.com">Free walkthrough</a></nav></header>
+  </div><nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation" hidden><a href="/" aria-current="page">Home</a><a href="/#platform">Platform</a><a href="/solutions/robotics-integrators/">Solutions</a><a href="/assessment/">Assessment</a><a href="/#company">Company</a><a href="https://studio.placeauth.com/">Studio ↗</a><a href="https://demo.placeauth.com">Free walkthrough</a></nav></header>
   <main>
     <section class="hero" id="home"><div class="city-grid" aria-hidden="true"><div class="city-grid-lines"></div><div class="city-blocks" id="city-blocks"></div><div class="scope-outline scope-one"></div><div class="scope-outline scope-two"></div><div class="city-coordinate">PLACE / CONTEXT / POLICY<br>41° 52' 55.2" N &nbsp; 87° 37' 40.1" W</div><div class="city-scale"><i></i> OPERATIONAL SCOPE <b>01—04</b></div></div>
       <div class="container hero-content"><div class="hero-kicker"><span class="status-dot"></span> PLACEAUTH PLATFORM · FOR ROBOTICS TEAMS</div><h1>Your facility rules.<br><span>Every robot request.</span></h1><p class="hero-lede">Model the rules that vary from one customer facility to another. PlaceAuth checks robot requests against those rules and shows the decision and its reason, alongside your existing fleet and facility systems.</p><div class="hero-actions"><a href="mailto:sales@placeauth.com?subject=Request%20a%20Free%20Product%20Walkthrough" class="button button-primary">Request a Free Product Walkthrough</a><a href="https://demo.placeauth.com" class="button button-ghost">Explore the interactive demo</a></div><div class="hero-footnote"><span>WORKING PRODUCT MVP</span><i></i><span>FICTIONAL PUBLIC DEMO</span><i></i><span>INTEGRATOR ASSESSMENTS AVAILABLE</span></div></div>
@@ -35,56 +35,108 @@
         <div class="integrator-layout">
           <div class="integrator-copy">
             <span class="eyebrow">SOLUTIONS · ROBOTICS INTEGRATORS</span>
-            <h2>One integration. <span>Consistent spatial authorization.</span></h2>
+            <h2>One integration. <span>Consistent spatial&nbsp;authorization.</span></h2>
             <p>Bring policy-driven access control to existing robotics deployments without replacing fleet management or navigation infrastructure.</p>
             <a href="/solutions/robotics-integrators/" class="button button-primary">Explore the integrator solution</a>
           </div>
           <figure class="integrator-plan">
-            <figcaption>Facility access <span>Illustrative schematic</span></figcaption>
-            <svg viewBox="0 0 480 270" role="img" aria-label="An autonomous mobile robot travels through authorized receiving toward a conditional checkpoint. Entry to packing requires approval. The restricted lab is off route.">
+            <svg viewBox="0 0 480 345" role="img" aria-label="An autonomous mobile robot follows the approved route in Receiving and stops before the checkpoint. The dashed route to Packing requires approval. The restricted Lab is off route.">
               <defs>
-                <pattern id="floor-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#284360" stroke-width=".8"/></pattern>
-                <g id="rack" fill="#234057" stroke="#547589"><rect width="72" height="18" rx="2"/><path d="M18 0v18M36 0v18M54 0v18"/></g>
+                <pattern id="floor-grid" width="52" height="27" patternUnits="userSpaceOnUse">
+                  <path d="M0 0L52 27M0 27L52 0" fill="none" stroke="#88a6c6" stroke-width=".8"/>
+                </pattern>
+                <radialGradient id="floor-fade"><stop offset=".45" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+                <mask id="floor-mask"><ellipse cx="240" cy="174" rx="240" ry="168" fill="url(#floor-fade)"/></mask>
+                <g id="rack" stroke="#7993b0" stroke-width=".9" stroke-linejoin="round">
+                  <path fill="#c3d4e5" d="M0 0v12l38 20V20Z"/>
+                  <path fill="#99b1ca" d="M38 20v12l17-9V11Z"/>
+                  <path fill="#f8fbff" d="M0 0l17-9 38 20-17 9Z"/>
+                  <path fill="none" d="M13 19V7l17-9M26 26V14l17-9"/>
+                </g>
+                <path id="receiving-floor" d="M20 172L202 76 310 132 128 228Z"/>
+                <path id="lab-floor" d="M222 66L316 16 432 76 338 126Z"/>
+                <path id="packing-floor" d="M150 240L330 145 457 210 274 306Z"/>
+                <path id="approved-track" d="M71 173L151 131Q164 124 177 131L216 151"/>
               </defs>
-              <rect width="480" height="270" fill="url(#floor-grid)"/>
-              <path fill="#14b8a61a" stroke="#40d9bc" d="M15 16H231V132H285V254H15Z"/>
-              <rect x="249" y="16" width="216" height="99" fill="#fb718516" stroke="#fb8192"/>
-              <rect x="303" y="132" width="162" height="122" fill="#ffbe4614" stroke="#fac567" stroke-dasharray="5 3"/>
-              <g font-size="17" font-weight="bold">
-                <text x="31" y="44" fill="#65e6c8">Authorized</text>
-                <text x="265" y="44" fill="#ff95a3">Restricted</text>
-                <text x="318" y="160" fill="#ffd080">Conditional</text>
+              <path fill="url(#floor-grid)" mask="url(#floor-mask)" d="M0 0H480V345H0Z"/>
+              <g class="zone-floors" stroke-width="1.6" stroke-linejoin="round">
+                <g transform="translate(0 7)" opacity=".18">
+                  <use href="#receiving-floor" fill="#14b8a6"/><use href="#lab-floor" fill="#fb7185"/><use href="#packing-floor" fill="#ffbe46"/>
+                </g>
+                <use href="#receiving-floor" fill="#bcf7e7" fill-opacity=".65" stroke="#10ac91"/>
+                <use href="#lab-floor" fill="#ffe1e6" fill-opacity=".76" stroke="#e36a82"/>
+                <use href="#packing-floor" fill="#fff0c9" fill-opacity=".8" stroke="#eda72b" stroke-dasharray="6 3"/>
               </g>
-              <g fill="#cadbea" font-size="15"><text x="31" y="64">Receiving</text><text x="265" y="64">Lab</text><text x="318" y="180">Packing</text></g>
-              <use href="#rack" x="32" y="82"/><use href="#rack" x="32" y="112"/>
-              <use href="#rack" x="32" y="142"/><use href="#rack" x="32" y="172"/>
-              <use href="#rack" x="265" y="80"/><use href="#rack" x="350" y="80"/>
-              <g transform="translate(432 50)" stroke="#ff95a3" stroke-width="2" fill="none"><rect x="-9" y="-3" width="18" height="14" rx="2"/><path d="M-5-3v-5a5 5 0 0 1 10 0v5"/></g>
-              <path d="M47 222H142Q158 222 158 206V171Q158 155 174 155H198Q214 155 214 171V201Q214 217 230 217H294" stroke="#57e3c2" fill="none" stroke-width="4"/>
-              <circle cx="47" cy="222" r="6" fill="#122739" stroke="#57e3c2" stroke-width="3"/>
-              <path class="approval-route" d="M307 217H425" stroke="#ffd080" stroke-width="4" stroke-dasharray="8 6"/>
-              <path fill="#ffd080" d="M435 217l-13-8v16Z"/>
-              <path fill="#152436" stroke="#ffd080" stroke-width="2" d="M294 205l12 12-12 12-12-12Z"/>
-              <g transform="translate(184 155)">
-                <circle r="27" fill="#388bff35" stroke="#69b8ff"/>
-                <rect x="-13" y="-18" width="26" height="36" rx="6" fill="#6697bf"/>
-                <rect x="-20" y="-14" width="40" height="28" rx="7" fill="#ecf6ff"/>
-                <circle cx="-5" r="8" fill="#122740"/><circle cx="-5" r="4" fill="#419aff"/>
-                <path stroke="#2563eb" stroke-width="4" d="M13-8V8"/>
+              <use href="#rack" x="103" y="184"/><use href="#rack" x="131" y="169"/>
+              <use href="#rack" x="303" y="53"/><use href="#rack" x="334" y="69"/>
+              <use href="#rack" x="221" y="246"/><use href="#rack" x="250" y="231"/>
+              <g transform="translate(275 66)" stroke="#ba334d" stroke-width="2" fill="#fff5f7">
+                <rect x="-9" y="-4" width="18" height="14" rx="2"/><path d="M-5-4v-5a5 5 0 0 1 10 0v5" fill="none"/>
+              </g>
+              <use href="#approved-track" fill="none" stroke="#048978" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="71" cy="173" r="6" fill="white" stroke="#048978" stroke-width="3"/>
+              <path d="M258 173L365 229" stroke="#c57b05" fill="none" stroke-width="3.5" stroke-dasharray="7 6"/>
+              <g stroke="#bd7200" stroke-width="2" fill="#fff5d8">
+                <path d="M196 188l70-38" stroke-width="4"/>
+                <path d="M191 166v23l5 3 5-3v-23l-5-3Z M260 129v23l5 3 5-3v-23l-5-3Z"/>
+              </g>
+              <g class="receiving-robot">
+                <ellipse cy="3" rx="21" ry="10" fill="#174481" opacity=".2"/>
+                <path d="M-20-9v11L0 13 20 2V-9Z" fill="#264260" stroke="#173553"/>
+                <path d="M-20-9L0 2 20-9V-4L0 7-20-4Z" fill="#2563eb"/>
+                <path d="M-20-9L0-20 20-9 0 2Z" fill="#fff" stroke="#3368ab"/>
+                <ellipse cy="-10" rx="8" ry="5" fill="#122740"/><ellipse cy="-12" rx="6" ry="3" fill="#419aff"/>
+              </g>
+              <g stroke="#8196af" stroke-width="1.2" fill="none">
+                <path d="M18 68H95L120 113M422 47V63L397 76M465 266H399L379 242M21 276H108L192 194"/>
+              </g>
+              <g fill="#476684"><circle cx="120" cy="113" r="3"/><circle cx="397" cy="76" r="3"/><circle cx="379" cy="242" r="3"/><circle cx="192" cy="194" r="3"/></g>
+              <g font-size="19" font-weight="700" fill="#142d4b">
+                <text x="16" y="37">Receiving</text><text x="466" y="17" text-anchor="end">Lab</text>
+                <text x="466" y="288" text-anchor="end">Packing</text><text x="18" y="299">Checkpoint</text>
+              </g>
+              <g font-size="17" font-weight="600">
+                <text x="16" y="58" fill="#047968">Authorized</text><text x="466" y="38" text-anchor="end" fill="#b02d48">Restricted</text>
+                <text x="466" y="310" text-anchor="end" fill="#935800">Conditional</text><text x="18" y="321" fill="#935800">Approval required</text>
               </g>
             </svg>
-            <div class="route-key"><span>Approved route</span><span>Requires approval</span></div>
+            <figcaption>Illustrative schematic</figcaption>
           </figure>
+          <script>
+            (() => {
+              const plan = document.currentScript.previousElementSibling;
+              if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+              const observer = new IntersectionObserver(([entry]) => {
+                if (entry.intersectionRatio < 0.4) return;
+                plan.classList.add('route-visible');
+                observer.disconnect();
+              }, {threshold: 0.4});
+              observer.observe(plan);
+            })();
+          </script>
         </div>
         <ul class="integrator-benefits"><li>Vendor neutrality</li><li>Policy-driven authorization</li><li>Auditable decisions</li></ul>
       </div>
     </section>
+    <section class="studio-invite" id="studio" aria-labelledby="studio-heading">
+      <div class="container">
+        <span class="eyebrow">PLACEAUTH STUDIO · FOR THE BUILDERS</span>
+        <img src="/assets/studio-rover.svg" width="620" height="550" loading="lazy" alt="Concept illustration of a workshop rover approaching a marked boundary">
+        <h2 id="studio-heading"><span>Your robot.</span> <span>Your world.</span> <span>Your rules.</span></h2>
+        <p>Explore the next generation of development tools for robotics and physical AI. Help shape how autonomous machines interact with the world around them.</p>
+        <div class="studio-actions">
+          <a class="button button-primary" href="https://studio.placeauth.com/">Explore Studio ↗</a>
+          <small>Currently in product discovery.</small>
+        </div>
+      </div>
+    </section>
+
     <section class="company-section section-pad" id="company">
       <div class="container company-layout">
         <div class="company-intro">
           <span class="eyebrow">COMPANY · OUR MISSION</span>
           <h2>PlaceAuth Technologies</h2>
-          <p class="company-mission">Bringing place-specific policy into <span>autonomous operations.</span></p>
+          <p class="company-mission">Building the foundation for <span>authorized autonomy.</span></p>
           <p class="company-lede">We build software to help teams model facility-specific operating rules, evaluate autonomous system requests against them, and review the results. Our working MVP is available for scoped evaluation as Platform 1.0 development continues.</p>
         </div>
         <div class="company-pillars">
@@ -96,7 +148,7 @@
     <section class="assessment-teaser section-pad" aria-labelledby="offer-title"><div class="container teaser-layout"><div><span class="eyebrow">OPTIONAL, FIXED-SCOPE SERVICE</span><h2 id="offer-title">Find out where the check could fit.</h2><p>Bring one real robot workflow. We will model the agreed facility rules, review test results with you and document a practical integration recommendation.</p><a href="/assessment/" class="button button-primary">See the assessment scope</a></div><div class="teaser-price"><span>FIXED ASSESSMENT FEE</span><strong>$1,500</strong><p>$750 upfront · $750 after you review the deliverables.</p><small>One facility · up to five spaces · up to ten agreed cases. Target: five business days after scope, inputs and availability are confirmed.</small></div></div></section>
     <section class="closing-cta" id="contact"><div class="container closing-inner"><div><span class="eyebrow">START WITH ONE ROBOT TASK</span><h2>See whether <span class="closing-brand">PlaceAuth</span> fits your workflow.</h2><p>Start with the free product walkthrough. If you want to examine a real facility workflow, we can discuss the optional fixed-scope assessment.</p></div><a href="mailto:sales@placeauth.com?subject=Request%20a%20Free%20Product%20Walkthrough" class="button button-primary">Request a Free Product Walkthrough <span aria-hidden="true">→</span></a></div></section>
   </main>
-  <footer class="site-footer"><div class="container footer-top"><div><a class="brand brand-light" href="#home" aria-label="PlaceAuth Technologies home"><img class="brand-mark" src="./placeauth-emblem-light.png" alt=""><span class="brand-copy"><span class="brand-name">placeauth</span><span class="brand-subtitle">TECHNOLOGIES</span></span></a><p class="footer-tagline">Facility rules for <span>autonomous operations.</span></p></div><div class="footer-links"><div><span class="footer-label">EXPLORE</span><a href="#platform">Platform</a><a href="/solutions/robotics-integrators/">Robotics integrators</a><a href="https://demo.placeauth.com">Interactive demo</a><a href="/assessment/">Integration assessment</a><a href="#technology">Technology</a><a href="#company">Company</a></div><div><span class="footer-label">ORGANIZATIONS</span><a href="https://placeauth.org" target="_blank" rel="noreferrer">PlaceAuth Foundation ↗</a><a href="https://github.com/placeauth/spatial-policy-protocol/blob/main/spec/SPP-0.1.md" target="_blank" rel="noreferrer">Normative SPP specification ↗</a></div></div></div><div class="container footer-bottom"><span>© <span id="year"></span> PlaceAuth Technologies, Inc. All rights reserved.</span><span>Independent commercial software company · <a href="https://placeauth.org" target="_blank" rel="noreferrer">Foundation stewardship is independent</a></span></div></footer>
+  <footer class="site-footer"><div class="container footer-top"><div><a class="brand brand-light" href="#home" aria-label="PlaceAuth Technologies home"><img class="brand-mark" src="./placeauth-emblem-light.png" alt=""><span class="brand-copy"><span class="brand-name">placeauth</span><span class="brand-subtitle">TECHNOLOGIES</span></span></a><p class="footer-tagline">Facility rules for <span>autonomous operations.</span></p></div><div class="footer-links"><div><span class="footer-label">EXPLORE</span><a href="#platform">Platform</a><a href="/solutions/robotics-integrators/">Robotics integrators</a><a href="https://demo.placeauth.com">Interactive demo</a><a href="/assessment/">Integration assessment</a><a href="#technology">Technology</a><a href="#company">Company</a><a href="https://studio.placeauth.com/">PlaceAuth Studio ↗</a></div><div><span class="footer-label">ORGANIZATIONS</span><a href="https://placeauth.org" target="_blank" rel="noreferrer">PlaceAuth Foundation ↗</a><a href="https://github.com/placeauth/spatial-policy-protocol/blob/main/spec/SPP-0.1.md" target="_blank" rel="noreferrer">Normative SPP specification ↗</a></div></div></div><div class="container footer-bottom"><span>© <span id="year"></span> PlaceAuth Technologies, Inc. All rights reserved.</span><span>Independent commercial software company · <a href="https://placeauth.org" target="_blank" rel="noreferrer">Foundation stewardship is independent</a></span></div></footer>
   <script src="app.js" defer></script>
   <script type="module" src="hero-spatial-core.js"></script>
 </body>

@@ -331,17 +331,19 @@ body{background:#050608}main{background:#fff}
 .integrator-copy h2 span{display:block}
 .integrator-copy p{max-width:49ch;color:#455b70;font-size:17px;line-height:1.6;margin:0 0 25px}
 .integrator-copy .button{font-size:14px;min-height:46px;text-align:center}
-.integrator-plan{margin:0;background:#091828;color:#fff;border-radius:0;overflow:hidden}
-.integrator-plan figcaption,.route-key{display:flex;align-items:center;justify-content:space-between;padding:16px 5%;font-size:clamp(12px,1.2vw,16px);font-weight:700}
-.integrator-plan figcaption span{color:#b8cce1;font-size:.82em;font-weight:400}
-.integrator-plan svg{width:100%;display:block}
-.route-key{justify-content:center;gap:6%;font-size:clamp(11px,1vw,14px);font-weight:400;color:#dbeafe}
-.route-key span:before{content:"";display:inline-block;width:1.6em;border-top:3px solid #57e3c2;vertical-align:middle;margin-right:.55em}
-.route-key span+span:before{border-top:3px dashed #ffd080}
-@media(prefers-reduced-motion:no-preference){
-  .integrator-plan .approval-route{animation:integrator-route 1.4s linear infinite}
+.integrator-plan{width:86%;margin:0 auto;min-width:0}
+.integrator-plan svg{width:100%;height:auto;display:block;font-family:Arial,Helvetica,sans-serif}
+.integrator-plan .zone-floors{filter:drop-shadow(0 8px 7px rgba(37,74,125,.11))}
+.integrator-plan figcaption{text-align:center;color:#52687e;font-size:11px;letter-spacing:.09em}
+.receiving-robot{transform:translate(216px,151px)}
+@supports (offset-path:path("M0 0L1 1")){
+  .receiving-robot{transform:none;offset-path:path("M71 173L151 131Q164 124 177 131L216 151");offset-rotate:0deg;offset-anchor:0 0;offset-distance:100%}
+  @media(prefers-reduced-motion:no-preference){
+    .integrator-plan.route-visible .receiving-robot{animation:receiving-run 4.6s ease-in-out both}
+  }
 }
-@keyframes integrator-route{to{stroke-dashoffset:-28}}
+@keyframes receiving-run{from{offset-distance:0%}to{offset-distance:100%}}
+@media(max-width:1050px){.integrator-plan{width:100%;max-width:465px}}
 .integrator-benefits{display:flex;justify-content:space-evenly;align-items:center;list-style:none;padding:24px 0 0;margin:42px 0 0;border-top:1px solid var(--line);font-size:clamp(13px,1.25vw,16px);font-weight:600;text-align:center;color:#233c54}
 .integrator-benefits li{flex:1;padding:0 6px;text-wrap:balance}
 .integrator-benefits li+li{border-left:1px solid var(--line)}
@@ -367,3 +369,49 @@ main h2:not(.company-intro h2, .solution-hero-card h2),
   letter-spacing: var(--section-title-tracking);
   text-wrap: balance;
 }
+
+/* Keep all six navigation labels intact near the existing menu breakpoint. */
+@media (min-width:961px) and (max-width:1120px) {
+  .desktop-nav a { padding-inline:clamp(8px,calc(6vw - 50px),17px);white-space:nowrap }
+  .desktop-nav { margin-right:14px }
+}
+@media (max-width:960px) {
+  .mobile-nav { max-height:calc(100dvh - 68px);overflow-y:auto }
+}
+
+/* PlaceAuth Studio */
+.studio-invite {
+  text-align:center;color:white;padding:clamp(42px,5vw,74px) 0;
+  background:radial-gradient(ellipse at 50% 28%,#173e81 0%,#0b2041 48%,#09111e 90%);
+  border-bottom:1px solid #304561;
+}
+.studio-invite .eyebrow { display:block;color:#b9d8ff;font-size:clamp(9px,1vw,11px);letter-spacing:.16em;padding:0 }
+.studio-invite img { display:block;width:min(100%,340px);height:auto;margin:8px auto;mask-image:radial-gradient(ellipse closest-side,#000 78%,transparent 100%) }
+#studio-heading { font:700 clamp(35px,5.1vw,72px)/1.04 var(--section-title-font);letter-spacing:-.06em;margin:0;color:#fff }
+#studio-heading span { white-space:nowrap;color:inherit }
+#studio-heading span:last-child { color:#579aff }
+.studio-invite p { max-width:670px;margin:20px auto 26px;font-size:clamp(16px,1.45vw,19px);line-height:1.55;color:#d5e1f2;text-wrap:pretty }
+.studio-actions { display:flex;align-items:center;justify-content:center;gap:22px }
+.studio-actions small { color:#d5e1f2;font-size:13px }
+.studio-actions small::before { content:"";display:inline-block;width:7px;height:7px;background:#579aff;margin-right:8px;vertical-align:1px }
+@media (max-width:720px) {
+  #studio-heading { font-size:clamp(36px,11.5vw,56px) }
+  #studio-heading span { display:block }
+  .studio-invite img { width:min(82%,280px) }
+  .studio-actions { flex-direction:column;gap:16px }
+}
+
+/* Light company treatment immediately following the Studio feature. */
+.studio-invite + .company-section { background:#f5f7fa;border-top:0;color:#101b2b }
+.studio-invite + .company-section::before { content:none }
+#company .company-intro h2,#company .company-mission,#company .company-pillar h3 { color:#101b2b }
+#company .company-mission span { color:#1d56d7 }
+#company .company-lede,#company .company-pillar p { color:#425469 }
+#company .eyebrow,#company .text-link { color:#1553ba }
+#company .text-link:hover { color:#103677;text-decoration:underline }
+#company .company-pillar { background:#fff;border-color:#d8e3ee;border-left-color:#2563eb }
+#company .company-intro { container-type:inline-size }
+#company .company-mission { font-size:min(var(--section-title-size),8.8cqw);text-wrap:balance }
+#company .company-mission span { display:block;white-space:nowrap }
+.integrator-copy {container-type:inline-size}
+#applications .integrator-copy h2 {font-size:min(var(--section-title-size),7.55cqw)}

@@ -46,13 +46,14 @@
 <label class="check"><input type="checkbox" name="updates">I'd like occasional Studio product updates. I can opt out by replying.</label>
 <label class="check"><input type="checkbox" name="adult" required>I'm 18 or older.</label>
 <p class="form-note">By sending your email, you share the entered details with PlaceAuth Technologies, Inc. to evaluate interest and respond to your inquiry. Updates are optional. For access or deletion requests, contact <a href="mailto:contact@placeauth.com">contact@placeauth.com</a>. Do not include credentials or confidential project details.</p>
-<button class="button" type="submit">Prepare my interest email <span aria-hidden="true">→</span></button><p id="status" role="status" class="form-note"></p><noscript><p>JavaScript is disabled. Email <a href="mailto:sales@placeauth.com?subject=PlaceAuth%20Studio%20interest">sales@placeauth.com</a> directly to express interest.</p></noscript>
+<button class="button" type="submit" disabled>Prepare my interest email <span aria-hidden="true">→</span></button><p id="status" role="status" class="form-note"></p><noscript><p>JavaScript is disabled. Email <a href="mailto:sales@placeauth.com?subject=PlaceAuth%20Studio%20interest">sales@placeauth.com</a> directly to express interest.</p></noscript>
 </form></div></section>
 </main>
 <footer><div class="wrap foot"><div class="brand"><img src="/placeauth-emblem-light.png" alt="" width="36" height="36"><span>placeauth<small>STUDIO</small></span></div><p>A product discovery initiative by PlaceAuth Technologies, Inc.<br>Independent of PlaceAuth Foundation governance.</p><a href="/">Visit PlaceAuth Technologies ↗</a></div></footer>
 <script>
 (function(){
 const form=document.getElementById('interest');
+form.querySelector('button[type=submit]').disabled=false;
 document.querySelectorAll('[data-choice]').forEach(function(link){link.addEventListener('click',function(){document.getElementById('concept').value=link.dataset.choice;});});
 form.addEventListener('submit',function(e){e.preventDefault();const data=new FormData(form);const value=function(key){return String(data.get(key)||'Not provided').trim();};const body=['PlaceAuth Studio — founding developer interest','Email: '+value('email'),'Role: '+value('role'),'Concept: '+value('concept'),'Tools: '+value('tools'),'Project/challenge: '+value('challenge'),'Price interest: '+value('price'),'Discovery interview: '+(data.has('interview')?'Yes':'No'),'Product updates: '+(data.has('updates')?'Opted in':'Not opted in'),'Adult confirmation: Yes'].join('\n');
 document.getElementById('status').textContent='Your email draft should open. Review it and send it from your email application. Nothing has been submitted yet. If it does not open, contact sales@placeauth.com directly.';

@@ -77,11 +77,18 @@ header .bar{height:var(--mast)}
 .motion .pair>div{max-width:67svh;margin:auto;width:100%;align-self:start;margin-top:0}
 .motion .pair{gap:4%;justify-content:center;grid-template-columns:repeat(2,minmax(0,67svh))}
 .view-switch{display:none}
-#concepts .choices button{font-size:clamp(23px,3vw,40px);padding:12px}
-#scene{padding:1.8% 5%;grid-template-columns:37% 57%}
-#scene svg{max-height:200px}
-#scene h3{font-size:clamp(26px,2.45vw,36px)}
-#scene p{font-size:clamp(16px,1.2vw,18px);margin:12px 0 16px}
+#concepts .choices,#scene{max-width:960px;margin-inline:auto}
+#concepts .choices{gap:4px}
+#concepts .choices button{--tab-ink:#114dc8;--tab-tint:#e5edfc;display:flex;align-items:baseline;gap:8px;min-width:0;border-top:2px solid #cdd6e2;background:transparent;color:#344356;font-size:clamp(24px,2.3vw,28px);letter-spacing:-.035em;padding:10px 16px}
+#concepts .choices button:nth-child(2){--tab-ink:#a63b13;--tab-tint:#f9e9df}
+#concepts .choices button:nth-child(3){--tab-ink:#006955;--tab-tint:#e0f0ea}
+#concepts .choices button:is(:hover,[aria-pressed=true]){background:var(--tab-tint);color:var(--tab-ink)}
+#concepts .choices button[aria-pressed=true]{border-color:var(--tab-ink)}
+#concepts .choices small{margin:0;letter-spacing:.05em}
+#scene{padding:20px 24px;grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:24px}
+#scene svg{width:min(100%,270px);height:auto;justify-self:center;margin:0}
+#scene h3{font-size:clamp(23px,2.25vw,30px);line-height:1.1;text-wrap:balance}
+#scene p{font-size:clamp(16px,1.2vw,18px);margin:10px 0 12px}
 #engineering small{font-size:clamp(10px,1.05vw,12px);letter-spacing:.08em}
 @media(max-width:760px){
 .motion .wrap{max-width:520px}
@@ -92,10 +99,10 @@ header .bar{height:var(--mast)}
 .motion .pair{display:block}
 .view-switch:not([hidden])+.pair:not(.second)>div:last-child,.view-switch:not([hidden])+.second>div:first-child{display:none}
 .motion .pair>div,.motion .clip{max-width:100%}
-#concepts .choices button{font-size:4.5vw;padding:9px 5px}
-#concepts .choices small{font-size:10px;margin-bottom:3px}
-#scene{grid-template-columns:100%;padding:4% 6% 6%}
-#scene svg{max-height:145px;margin-bottom:12px}
+#concepts .choices button{flex-direction:column;gap:3px;font-size:clamp(15px,4vw,20px);padding:8px}
+#concepts .choices small{font-size:10px}
+#scene{grid-template-columns:minmax(0,1fr);gap:12px;padding:14px 16px 18px}
+#scene svg{width:min(100%,205px)}
 #engineering small{font-size:clamp(10px,2.8vw,12px)}
 }
 </style>

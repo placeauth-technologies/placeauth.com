@@ -1,4 +1,0 @@
-# Binary downloadable and visual assets must retain their exact bytes.
-*.pdf binary
-*.png binary
-*.mp4 binary

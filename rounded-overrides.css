@@ -1,0 +1,137 @@
+/* PlaceAuth Technologies — Rounded Design Pass (matching placeauth.org) */
+:root {
+  --pa-radius-xs: 6px;
+  --pa-radius-sm: 8px;
+  --pa-radius-md: 12px;
+  --pa-radius-lg: 16px;
+}
+
+/* Header & Navigation — clean, restrained corners instead of segregated pills */
+.header-cta,
+.site-header .header-cta,
+.nav-toggle {
+  border-radius: var(--pa-radius-sm) !important;
+}
+
+.desktop-nav a,
+.site-nav a,
+.mobile-nav a {
+  border-radius: var(--pa-radius-xs) !important;
+}
+
+/* Buttons & CTAs — cohesive rounded-rectangle feel like placeauth.org */
+.btn,
+.button,
+.cta,
+a[class*="button"],
+a[class*="btn"],
+button[class*="button"],
+button[class*="btn"],
+.status-toggle,
+.disclosure-trigger,
+details > summary {
+  border-radius: var(--pa-radius-sm) !important;
+}
+
+/* Hero visual / preview containers */
+.hero-visual,
+.showcase-media,
+.preview-card,
+.commercial-showcase figure,
+.commercial-showcase .media-frame,
+.applications-visual,
+.schematic-card,
+.studio-visual {
+  border-radius: var(--pa-radius-lg) !important;
+  overflow: hidden;
+}
+
+.showcase-media img,
+.preview-card img,
+.commercial-showcase img {
+  border-radius: var(--pa-radius-md) !important;
+}
+
+/* Cards, panels, workflow blocks, scenario rows */
+.card,
+.scenario-item,
+.scenario-row,
+.pa-scenario,
+.workflow-card,
+.pa-workflow article,
+.decision-card,
+.decision-flow article,
+.decision-step,
+.company-card,
+.mission-card,
+.engage-step,
+.pa-engage article,
+.scope-item,
+.scope-card,
+.status-drawer,
+.status-panel,
+.boundary-note,
+.callout,
+.integration-boundary,
+.pa-callout,
+.disclosure-panel,
+.pa-disclosure {
+  border-radius: var(--pa-radius-md) !important;
+}
+
+/* Softer outer wrappers & dark callout boxes */
+.commercial-showcase .showcase-card,
+.pa-workflow .workflow-footer,
+.decision-flow .boundary-bar,
+.dark-band .status-box,
+.studio-invite .studio-card {
+  border-radius: var(--pa-radius-lg) !important;
+}
+
+/* Inputs, tags, badges — subtle rounded corners instead of full pills */
+.eyebrow-pill,
+.status-pill,
+.tag,
+.badge,
+.chip,
+input,
+select,
+textarea {
+  border-radius: var(--pa-radius-xs) !important;
+}
+
+/* Ensure subtle depth on bordered rounded cards */
+.pa-workflow article,
+.decision-flow article,
+.company-card,
+.preview-card {
+  box-shadow: 0 10px 30px -22px rgba(6, 22, 37, 0.28);
+}
+
+/* Specific live placeauth.com refined classes */
+.pa-example {
+  border-radius: var(--pa-radius-md) !important;
+  padding: 18px 20px !important;
+  margin-bottom: 10px !important;
+  background: #f8fafc !important;
+  border: 1px solid var(--line, #dbe4ee) !important;
+}
+
+.pa-example strong:before {
+  border-radius: 3px !important;
+}
+
+.pa-flow,
+.pa-path {
+  border-radius: var(--pa-radius-md) !important;
+}
+
+/* Accordion summary rounding */
+details[open] > summary {
+  border-radius: var(--pa-radius-md) var(--pa-radius-md) 0 0 !important;
+}
+
+details {
+  border-radius: var(--pa-radius-md) !important;
+  overflow: hidden;
+}
